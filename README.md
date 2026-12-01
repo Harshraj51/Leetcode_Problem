@@ -35,11 +35,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3934-smallest-unique-subarray) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [1201-ugly-number-iii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3360-stone-removal-game) |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Union-Find
 |  |
