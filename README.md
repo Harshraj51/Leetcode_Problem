@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0345-reverse-vowels-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
