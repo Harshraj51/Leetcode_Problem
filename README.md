@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
@@ -67,12 +68,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [1201-ugly-number-iii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1201-ugly-number-iii) |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
