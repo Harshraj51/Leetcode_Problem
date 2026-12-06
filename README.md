@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -185,4 +188,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
