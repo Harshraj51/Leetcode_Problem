@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0002-add-two-numbers) |
 | [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0002-add-two-numbers) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -219,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2097-valid-arrangement-of-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
