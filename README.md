@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3934-smallest-unique-subarray) |
 ## Tree
@@ -227,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0002-add-two-numbers) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
