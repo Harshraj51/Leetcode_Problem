@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2295-replace-elements-in-an-array) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0152-maximum-product-subarray) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3946-maximum-number-of-items-from-sale-i) |
