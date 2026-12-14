@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0152-maximum-product-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0303-range-sum-query-immutable) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2256-minimum-average-difference) |
 ## Sliding Window
