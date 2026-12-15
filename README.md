@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0056-merge-intervals) |
 | [0152-maximum-product-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0152-maximum-product-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0303-range-sum-query-immutable) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0056-merge-intervals) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -260,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
