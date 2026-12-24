@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3360-stone-removal-game) |
@@ -303,4 +304,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
