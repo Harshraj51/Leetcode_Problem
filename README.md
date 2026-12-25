@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1992-find-all-groups-of-farmland) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3360-stone-removal-game) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harshraj51/Leetcode_Problem/tree/master/1992-find-all-groups-of-farmland) |
@@ -259,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/0672-bulb-switcher-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
