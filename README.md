@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3934-smallest-unique-subarray) |
 ## Tree
 |  |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Harshraj51/Leetcode_Problem/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Harshraj51/Leetcode_Problem/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
